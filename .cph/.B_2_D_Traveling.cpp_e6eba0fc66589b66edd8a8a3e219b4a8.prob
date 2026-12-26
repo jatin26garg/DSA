@@ -1,0 +1,1 @@
+{"name":"B. 2D Traveling","url":"https://codeforces.com/contest/1869/problem/B","interactive":false,"memoryLimit":0,"timeLimit":3000,"group":"Codeforces - Codeforces Round 896 (Div. 2)","tests":[{"id":1793450074900,"input":"4\n4\n1 2 3 4\n10\n1 2 4 6 7 8 10 11 15 16\n6\n1 2 3 15 17 18\n1\n3\n","output":""}],"srcPath":"f:\\first\\B_2_D_Traveling.cpp"}

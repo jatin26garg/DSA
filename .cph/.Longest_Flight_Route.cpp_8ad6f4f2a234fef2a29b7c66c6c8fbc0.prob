@@ -1,0 +1,1 @@
+{"name":"Longest Flight Route","url":"https://cses.fi/problemset/task/1680","interactive":false,"memoryLimit":512,"timeLimit":1000,"group":"CSES - CSES Problem Set","tests":[{"id":1781496190690,"input":"5 5\n1 2\n2 5\n1 3\n3 4\n4 5\n","output":"4\n1 3 4 5\n"}],"srcPath":"c:\\Users\\jatin\\OneDrive\\Desktop\\first\\Longest_Flight_Route.cpp"}

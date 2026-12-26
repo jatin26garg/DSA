@@ -1,0 +1,1 @@
+{"name":"Local: Two_Sets_II","url":"f:\\first\\Two_Sets_II.cpp","tests":[{"id":1791988108525,"input":"7\n001\n000\n010\n00010\n100111011\n001011010\n1111\n","output":"2\n1\n-1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\first\\Two_Sets_II.cpp","group":"local","local":true}

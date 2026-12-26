@@ -1,0 +1,1 @@
+{"name":"Shortest Routes I","url":"https://cses.fi/problemset/task/1671","interactive":false,"memoryLimit":512,"timeLimit":1000,"group":"CSES - CSES Problem Set","tests":[{"id":1781440648923,"input":"3 4\n1 2 6\n1 3 2\n3 2 3\n1 3 4\n","output":"0 5 2\n"}],"srcPath":"c:\\Users\\jatin\\OneDrive\\Desktop\\first\\Shortest_Routes_I.cpp"}

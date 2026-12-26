@@ -1,0 +1,1 @@
+{"name":"C. Yet Another Card Deck","url":"https://codeforces.com/contest/1511/problem/C","interactive":false,"memoryLimit":0,"timeLimit":3000,"group":"Codeforces - Educational Codeforces Round 107 (Rated for Div. 2)","tests":[{"id":1792338540029,"input":"7 5\n2 1 1 4 3 3 1\n3 2 1 1 4\n","output":"5 2 3 1 5\n"}],"srcPath":"f:\\first\\C_Yet_Another_Card_Deck.cpp"}

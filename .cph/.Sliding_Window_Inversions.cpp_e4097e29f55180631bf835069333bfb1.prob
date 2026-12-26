@@ -1,0 +1,1 @@
+{"name":"Sliding Window Inversions","url":"https://cses.fi/problemset/task/3223","interactive":false,"memoryLimit":512,"timeLimit":1000,"group":"CSES - CSES Problem Set","tests":[{"id":1781263484723,"input":"8 3\n1 2 3 2 5 2 4 4\n","output":"0 1 1 1 2 0\n"}],"srcPath":"c:\\Users\\jatin\\OneDrive\\Desktop\\first\\Sliding_Window_Inversions.cpp"}

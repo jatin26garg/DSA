@@ -1,0 +1,1 @@
+{"name":"C. Decreasing String","url":"https://codeforces.com/contest/1886/problem/C","interactive":false,"memoryLimit":0,"timeLimit":3000,"group":"Codeforces - Educational Codeforces Round 156 (Rated for Div. 2)","tests":[{"id":1783490952778,"input":"3\ncab\n6\nabcd\n9\nx\n1\n","output":"abx\n"}],"srcPath":"f:\\first\\C_Decreasing_String.cpp"}

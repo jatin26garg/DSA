@@ -1,0 +1,1 @@
+{"name":"Array Division","url":"https://cses.fi/problemset/task/1085","interactive":false,"memoryLimit":512,"timeLimit":1000,"group":"CSES - CSES Problem Set","tests":[{"id":1781369039087,"input":"5 3\n2 4 7 3 5\n","output":"8\n"}],"srcPath":"c:\\Users\\jatin\\OneDrive\\Desktop\\first\\Array_Division.cpp"}

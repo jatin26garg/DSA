@@ -1,0 +1,1 @@
+{"name":"Counting Rooms","url":"https://cses.fi/problemset/task/1192","interactive":false,"memoryLimit":512,"timeLimit":1000,"group":"CSES - CSES Problem Set","tests":[{"id":1781424040828,"input":"5 8\n########\n#..#...#\n####.#.#\n#..#...#\n########\n","output":"3\n"}],"srcPath":"c:\\Users\\jatin\\OneDrive\\Desktop\\first\\Counting_Rooms.cpp"}
